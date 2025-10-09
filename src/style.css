@@ -21,7 +21,7 @@
   min-width: 200px;
   padding: 8px;
 }
-header#nombre-empresa {
+#nombre-empresa {
   font-weight: bold;
   font-size: 2rem;
   text-align: center;
