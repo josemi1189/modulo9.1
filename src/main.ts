@@ -1,3 +1,4 @@
 import "./style.css";
+import { generaTicket } from "./ui/ui";
 
-console.log("Hello Typescript!");
+document.addEventListener("DOMContentLoaded", ()=> generaTicket() ); 

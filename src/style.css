@@ -1,5 +1,5 @@
 :root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: Arial, Verdana, Geneva, Tahoma, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
@@ -13,6 +13,87 @@
   -moz-osx-font-smoothing: grayscale;
   -webkit-text-size-adjust: 100%;
 }
+
+
+#ticket {
+  box-shadow: 0px 0px 2px 0px #808080;
+  width: 80vw;
+  min-width: 200px;
+  padding: 8px;
+}
+header#nombre-empresa {
+  font-weight: bold;
+  font-size: 2rem;
+  text-align: center;
+}
+#datos-empresa {
+  padding-left: 7px;
+  
+  span {
+    display: block;
+  }
+}
+
+#tit-productos, .fila {
+  display: grid;
+  grid-template-columns: 2fr repeat(5, 1fr);
+  margin-top: 10px;
+}
+#tit-productos { 
+  border-bottom: 1px solid #b7b7b7;
+  text-align: center;
+}
+
+
+
+#productos {
+  padding-bottom: 5px;
+  border-bottom: 1px solid #b7b7b7;
+  text-align: center;
+}
+#productos span:first-child {
+  text-align: left;
+}
+#productos span:last-child {
+  text-align: right;
+}
+
+
+#tit-iva, .fila-iva {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  text-transform: capitalize;
+}
+
+.info-iva {
+  margin-top: 15px;
+  margin-bottom: 10px;
+  border-top: 1px dashed #b7b7b7;
+  text-align: center;
+}
+
+
+#totales {
+  margin: 10px 0;
+  text-align: right;
+  
+}
+#total {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
 
 a {
   font-weight: 500;
@@ -40,7 +121,6 @@ h1 {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
-  text-align: center;
 }
 
 .logo {
